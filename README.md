@@ -33,11 +33,9 @@
 
 I'm an **AI & Computer Engineer** focused on architecting and turning modern machine learning, Large Language Models, and intelligent systems into reliable, production-grade solutions. My core expertise centers on **Python, Large Language Models (LLMs), Prompt Engineering, AI Agents, Retrieval-Augmented Generation (RAG), Machine Learning, and modern web design**.
 
-At **[Swepety AI](https://swepety.com)**, I lead the design and implementation of AI consulting and automation solutions for businesses and agencies. My day-to-day work involves architecting autonomous agent workflows, intelligent customer follow-up systems, voice agents, and practical RAG engines that eliminate repetitive busywork and streamline operations.
+At **[Swepety AI](https://swepety.com)**, I build an AI DM setter that replies to your Instagram DMs, sorts the serious leads, and books the call for you, even at 2 a.m. Less busywork, more booked calls.
 
-Beyond building client and production systems, I am passionate about crafting thoughtful digital products, experimenting with cutting-edge agent frameworks, and designing clean, high-impact web experiences. 
-
-**Always open to meaningful conversations, innovative collaborations, and impactful AI projects—feel free to connect!**
+**Got an idea? [Book a quick call](https://calendar.app.google/AU6k46uGdccU72Hp6).**
 
 ---
 
