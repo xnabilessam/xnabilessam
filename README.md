@@ -47,6 +47,7 @@ Beyond building client and production systems, I am passionate about crafting th
   <img src="./assets/microsoft-badge.svg" alt="Microsoft Certified" width="197" height="28" />
   <img src="https://img.shields.io/badge/HubSpot%20Certified-E05A38?style=for-the-badge&logo=hubspot&logoColor=white" alt="HubSpot Certified" />
   <img src="https://img.shields.io/badge/Official%20Meta%20Tech%20Provider-0064E0?style=for-the-badge&logo=meta&logoColor=white" alt="Official Meta Tech Provider" />
+  <img src="https://img.shields.io/badge/Anthropic%20Certified-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic Certified" />
 </p>
 
 ---
